@@ -1,0 +1,19 @@
+# Binary
+ccp
+bin/
+
+# Test binary
+*.test
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OMC state (session data, not source code)
+.omc/
